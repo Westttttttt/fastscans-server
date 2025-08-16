@@ -1,0 +1,37 @@
+{
+    // Docs: https://aka.ms/tsconfig
+    "compilerOptions": {
+        // Layout
+        "rootDir": "./src", // where your .ts code lives
+        "outDir": "./dist", // where compiled JS goes
+
+        // Node environment
+        "module": "NodeNext", // modern Node module resolution
+        "moduleResolution": "NodeNext",
+        "target": "ES2022", // modern JS, safe for Node 18+
+        "lib": ["ES2022"], // core JS libs
+        "types": ["node"], // Node.js globals (fs, path, etc)
+
+        "esModuleInterop": true,
+        // Output helpers
+        "sourceMap": true,
+        "declaration": true,
+        "declarationMap": true,
+
+        // Strictness
+        "strict": true,
+        "noUncheckedIndexedAccess": true,
+        "exactOptionalPropertyTypes": true,
+
+        // Style / safety
+        "noImplicitReturns": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "noFallthroughCasesInSwitch": true,
+
+        // Performance / compatibility
+        "skipLibCheck": true
+    },
+    "include": ["src"], // compile only your source folder
+    "exclude": ["node_modules", "dist"]
+}
